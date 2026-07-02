@@ -10,7 +10,7 @@ This happens in two steps:
 1. Algorithmic Philosophy Creation (.md file)
 2. Express by creating p5.js generative art (.html + .js files)
 
-First, undertake this task: asdfasdf asdf  tesasdfasd fasdfasdfasdf
+First, undertake this task: asdfasdf asdf  tesasdfasd fasdfasdfasdf adasdf asdf asdf asdf asd
 
 ## ALGORITHMIC PHILOSOPHY CREATION
 
